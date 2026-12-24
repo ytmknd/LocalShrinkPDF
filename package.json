@@ -9,12 +9,12 @@
     "test:e2e": "node --test test/offline.test.mjs"
   },
   "dependencies": {
-    "@wasm-zoo/qpdf": "^0.1.1",
+    "@wasm-zoo/qpdf": "^0.1.2",
     "pdf-lib": "1.17.1",
-    "pdfjs-dist": "6.3.289"
+    "pdfjs-dist": "6.5.438"
   },
   "devDependencies": {
-    "esbuild": "0.25.12",
-    "playwright": "^1.63.0"
+    "esbuild": "0.28.2",
+    "playwright": "^1.66.1"
   }
 }
